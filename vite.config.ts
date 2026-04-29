@@ -20,8 +20,8 @@ export default defineConfig({
       variant: 'dark',
       position: 'bottom-right',
       prodOnly: true,
-      clickable: true,
-      clickUrl: 'https://www.trae.ai/solo?showJoin=1',
+      clickable: false,
+      clickUrl: '',
       autoTheme: true,
       autoThemeTarget: '#root'
     }), 
